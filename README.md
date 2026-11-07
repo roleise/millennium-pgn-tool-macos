@@ -1,5 +1,5 @@
 # millennium-pgn-tool-macos
-<<<<<<< Updated upstream
+
 A clone of the Millennium Chess pgn tool for macOs.
 
 =======
